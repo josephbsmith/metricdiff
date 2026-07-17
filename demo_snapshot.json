@@ -1,0 +1,17 @@
+{
+  "agency": "BLS",
+  "as_of": "2026-01-01",
+  "series": [
+    {
+      "id": "TEST001",
+      "name": "Test Series",
+      "definition": "A test series for validation",
+      "denominator": "1",
+      "units": "Index",
+      "classification": "Economic",
+      "seasonal_adjustment": "Seasonally Adjusted",
+      "revision_policy": "Preliminary",
+      "source_url": "https://example.com"
+    }
+  ]
+}
